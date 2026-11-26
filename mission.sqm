@@ -8,7 +8,7 @@ class EditorData
 	toggles=77;
 	class ItemIDProvider
 	{
-		nextID=10850;
+		nextID=10897;
 	};
 	class MarkerIDProvider
 	{
@@ -16,18 +16,18 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=2327;
+		nextID=2338;
 	};
 	class Camera
 	{
-		pos[]={23890.455,15.390747,-13.203063};
-		dir[]={0.61641294,-0.51026046,0.5999192};
-		up[]={0.36577338,0.85982764,0.35597938};
-		aside[]={0.69755518,-7.1409158e-07,-0.71674806};
+		pos[]={23878.926,14.768518,23.567516};
+		dir[]={-0.45252237,-0.46229616,-0.76271659};
+		up[]={-0.23598853,0.88642508,-0.39773563};
+		aside[]={-0.86017889,-5.3512231e-06,0.51037568};
 	};
 };
 binarizationWanted=0;
-sourceName="test";
+sourceName="test0";
 addons[]=
 {
 	"A3_Characters_F",
@@ -49,7 +49,6 @@ addons[]=
 	"CUP_Creatures_Military_ACR",
 	"CUP_Creatures_Military_CDF",
 	"CUP_Creatures_Military_HIL",
-	"A3_Characters_F_Mark",
 	"CUP_Creatures_Military_USMC",
 	"A3_Characters_F_Exp",
 	"CUP_Creatures_Military_RussiaModern_Units",
@@ -97,7 +96,7 @@ class AddonsMetaData
 {
 	class List
 	{
-		items=46;
+		items=45;
 		class Item0
 		{
 			className="A3_Characters_F";
@@ -200,189 +199,182 @@ class AddonsMetaData
 		};
 		class Item16
 		{
-			className="A3_Characters_F_Mark";
-			name="Arma 3 Marksmen - Characters and Clothing";
-			author="Bohemia Interactive";
-			url="https://www.arma3.com";
-		};
-		class Item17
-		{
 			className="CUP_Creatures_Military_USMC";
 			name="CUP_Creatures_Military_USMC";
 		};
-		class Item18
+		class Item17
 		{
 			className="CUP_Creatures_Military_RussiaModern";
 			name="CUP_Creatures_Military_RussiaModern_Units";
 			author="Community Upgrade Project";
 		};
-		class Item19
+		class Item18
 		{
 			className="CUP_Creatures_Military_Chedaki";
 			name="CUP_Creatures_Military_Chedaki";
 		};
-		class Item20
+		class Item19
 		{
 			className="CUP_Creatures_Military_Russia";
 			name="CUP_Creatures_Military_Russia";
 		};
-		class Item21
+		class Item20
 		{
 			className="CUP_Creatures_People_Civil_Chernarus";
 			name="CUP_Creatures_People_Civil_Chernarus";
 		};
-		class Item22
+		class Item21
 		{
 			className="A3_Characters_F_AoW";
 			name="Arma 3 Art of War - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item23
+		class Item22
 		{
 			className="CUP_Creatures_Military_TakiInsurgents";
 			name="CUP_Creatures_Military_TakiInsurgents";
 		};
-		class Item24
+		class Item23
 		{
 			className="CUP_Creatures_People_Civil_Russia";
 			name="CUP_Creatures_People_Civil_Russia";
 		};
-		class Item25
+		class Item24
 		{
 			className="A3_Structures_F_EPC";
 			name="Arma 3 Win Episode - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item26
+		class Item25
 		{
 			className="A3_Structures_F";
 			name="Arma 3 - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item27
+		class Item26
 		{
 			className="A3_Props_F_Enoch";
 			name="Arma 3 Contact Platform - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item28
+		class Item27
 		{
 			className="A3_Structures_F_Enoch_Civilian";
 			name="Arma 3 Contact Platform - Civilian Buildings";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item29
+		class Item28
 		{
 			className="A3_Structures_F_Households";
 			name="Arma 3 - Houses";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item30
+		class Item29
 		{
 			className="A3_Structures_F_Exp_Commercial";
 			name="Arma 3 Apex - Commercial Buildings";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item31
+		class Item30
 		{
 			className="A3_Structures_F_Enoch_Cultural";
 			name="Arma 3 Contact Platform - Cultural Buildings";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item32
+		class Item31
 		{
 			className="A3_Modules_F";
 			name="Arma 3 Alpha - Scripted Modules";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item33
+		class Item32
 		{
 			className="A3_Structures_F_Mil";
 			name="Arma 3 - Military Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item34
+		class Item33
 		{
 			className="A3_Structures_F_Exp";
 			name="Arma 3 Apex - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item35
+		class Item34
 		{
 			className="A3_Boat_F_Jets";
 			name="Arma 3 Jets - Boats and Submersibles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item36
+		class Item35
 		{
 			className="A3_Characters_F_Enoch";
 			name="Arma 3 Contact Platform - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item37
+		class Item36
 		{
 			className="A3_Structures_F_Argo";
 			name="Arma 3 Malden - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item38
+		class Item37
 		{
 			className="A3_Structures_F_Exp_Cultural";
 			name="Arma 3 Apex - Cultural Buildings";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item39
+		class Item38
 		{
 			className="A3_Structures_F_Tank";
 			name="Arma 3 Tank - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item40
+		class Item39
 		{
 			className="CUP_Creatures_Military_SLA";
 			name="CUP_Creatures_Military_SLA";
 		};
-		class Item41
+		class Item40
 		{
 			className="CUP_CAStructures_E_Misc_Misc_Market";
 			name="CUP_CAStructures_E_Misc_Misc_Market";
 		};
-		class Item42
+		class Item41
 		{
 			className="A3_Characters_F_Kart";
 			name="Arma 3 Karts - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item43
+		class Item42
 		{
 			className="A3_Props_F_Exp";
 			name="Arma 3 Apex - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item44
+		class Item43
 		{
 			className="CUP_Creatures_Military_NAPA";
 			name="CUP_Creatures_Military_NAPA";
 		};
-		class Item45
+		class Item44
 		{
 			className="CUP_Creatures_Military_PMC";
 			name="CUP_Creatures_Military_PMC";
@@ -395,7 +387,6 @@ dlcs[]=
 	"Expansion",
 	"CUP_Units",
 	"Jets",
-	"Mark",
 	"Enoch",
 	"Argo",
 	"Kart"
@@ -548,7 +539,7 @@ class Mission
 			name="VehStore1_landSpawn";
 			type="Empty";
 			colorName="ColorBlack";
-			angle=228.85603;
+			angle=228.85602;
 			id=1107;
 		};
 		class Item3
@@ -1967,7 +1958,7 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23879.875,7.8606749,16.174999};
+						position[]={23879.875,7.8601103,16.174999};
 					};
 					side="West";
 					flags=7;
@@ -1978,7 +1969,6 @@ class Mission
 					};
 					id=10205;
 					type="CUP_B_US_Soldier_Light_UCP";
-					atlOffset=0.0005645752;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -2011,53 +2001,6 @@ class Mission
 					};
 				};
 				class Item2
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={23877.596,7.650053,16.626999};
-					};
-					side="West";
-					flags=5;
-					class Attributes
-					{
-						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""WhiteHead_20"", true];};";
-						isPlayable=1;
-					};
-					id=10215;
-					type="CUP_B_ILDU_Soldier_MarksmanDE";
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="speaker";
-							expression="_this setspeaker _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="Male01ENGB";
-								};
-							};
-						};
-						class Attribute1
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=1.02;
-								};
-							};
-						};
-						nAttributes=2;
-					};
-				};
-				class Item3
 				{
 					dataType="Object";
 					class PositionInfo
@@ -2104,12 +2047,57 @@ class Mission
 						nAttributes=2;
 					};
 				};
+				class Item3
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={23877.08,7.6205354,16.633999};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+						isPlayable=1;
+					};
+					id=10852;
+					type="CUP_B_US_Pilot";
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male08ENG";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=0.95999998;
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
 			};
 			class Attributes
 			{
 			};
 			id=1828;
-			atlOffset=0.0005645752;
 		};
 		class Item10
 		{
@@ -2170,7 +2158,7 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23876.797,7.9929638,14.659};
+						position[]={23876.625,8.0030842,14.55};
 					};
 					side="West";
 					flags=5;
@@ -2264,17 +2252,17 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23881.375,8.426878,13.811001};
+						position[]={23881.5,8.3991957,14.05};
 					};
 					side="West";
 					flags=5;
 					class Attributes
 					{
-						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""LivonianHead_1"", true];};";
 						isPlayable=1;
 					};
-					id=10226;
-					type="CUP_B_CZ_Soldier_RPG_DES";
+					id=10875;
+					type="CUP_B_US_SpecOps_Medic";
+					atlOffset=0.0050001144;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -2286,7 +2274,7 @@ class Mission
 								class data
 								{
 									singleType="STRING";
-									value="CUP_D_Male03_CZ_ACR";
+									value="Male09ENG";
 								};
 							};
 						};
@@ -2299,7 +2287,7 @@ class Mission
 								class data
 								{
 									singleType="SCALAR";
-									value=1.03;
+									value=0.98000002;
 								};
 							};
 						};
@@ -2418,40 +2406,6 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23876.074,8.3200846,12.610001};
-					};
-					side="West";
-					flags=5;
-					class Attributes
-					{
-						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""WhiteHead_10"", true];};";
-						isPlayable=1;
-					};
-					id=10221;
-					type="CUP_B_ILDU_Soldier_TeamleaderUS";
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=0.95999998;
-								};
-							};
-						};
-						nAttributes=1;
-					};
-				};
-				class Item3
-				{
-					dataType="Object";
-					class PositionInfo
-					{
 						position[]={23880.75,8.6926317,12.05};
 					};
 					side="West";
@@ -2494,6 +2448,52 @@ class Mission
 						nAttributes=2;
 					};
 				};
+				class Item3
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={23876.18,8.3361378,12.552};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+						isPlayable=1;
+					};
+					id=10879;
+					type="CUP_B_US_Officer_OCP";
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male03ENG";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=1.02;
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
 			};
 			class Attributes
 			{
@@ -2512,70 +2512,10 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23877.506,8.7910814,10.412001};
-					};
-					side="West";
-					flags=7;
-					class Attributes
-					{
-						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""Default"", true];};";
-						isPlayable=1;
-					};
-					id=10213;
-					type="B_ghillie_lsh_F";
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="speaker";
-							expression="_this setspeaker _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="Male09ENG";
-								};
-							};
-						};
-						class Attribute1
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=0.94999999;
-								};
-							};
-						};
-						class Attribute2
-						{
-							property="face";
-							expression="_this setface _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="";
-								};
-							};
-						};
-						nAttributes=3;
-					};
-				};
-				class Item1
-				{
-					dataType="Object";
-					class PositionInfo
-					{
 						position[]={23878.975,8.9282541,10.092};
 					};
 					side="West";
-					flags=5;
+					flags=7;
 					class Attributes
 					{
 						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""WhiteHead_21"", true];};";
@@ -2614,130 +2554,22 @@ class Mission
 						nAttributes=2;
 					};
 				};
-				class Item2
+				class Item1
 				{
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23880.375,8.9985266,10.175};
+						position[]={23875.625,8.6685343,10.55};
 					};
 					side="West";
 					flags=5;
 					class Attributes
 					{
-						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""WhiteHead_15"", true];};";
 						isPlayable=1;
 					};
-					id=10218;
-					type="CUP_B_CZ_Officer_WDL";
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="speaker";
-							expression="_this setspeaker _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="CUP_D_Male01_CZ_ACR";
-								};
-							};
-						};
-						class Attribute1
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=0.98000002;
-								};
-							};
-						};
-						nAttributes=2;
-					};
-				};
-				class Item3
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={23875.881,8.6128063,10.897};
-					};
-					side="West";
-					flags=5;
-					class Attributes
-					{
-						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""AfricanHead_02"", true];};";
-						isPlayable=1;
-					};
-					id=10222;
-					type="CUP_B_ILDU_Soldier_MarksmanDE";
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="speaker";
-							expression="_this setspeaker _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="Male05ENGB";
-								};
-							};
-						};
-						class Attribute1
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=1.01;
-								};
-							};
-						};
-						nAttributes=2;
-					};
-				};
-			};
-			class Attributes
-			{
-			};
-			id=1843;
-		};
-		class Item13
-		{
-			dataType="Group";
-			side="West";
-			class Entities
-			{
-				items=4;
-				class Item0
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={23880,9.3741856,7.9250002};
-					};
-					side="West";
-					flags=5;
-					class Attributes
-					{
-						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""WhiteHead_02"", true];};";
-						isPlayable=1;
-					};
-					id=10202;
-					type="CUP_B_USMC_Medic_des";
-					atlOffset=0.0025644302;
+					id=10855;
+					type="CUP_B_US_Officer_OEFCP";
+					atlOffset=0.010000229;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -2762,14 +2594,120 @@ class Mission
 								class data
 								{
 									singleType="SCALAR";
-									value=1.02;
+									value=1;
 								};
 							};
 						};
 						nAttributes=2;
 					};
 				};
-				class Item1
+				class Item2
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={23877.529,8.8115902,10.304};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+						isPlayable=1;
+					};
+					id=10895;
+					type="CUP_B_US_Sniper_OCP";
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male11ENG";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=1;
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
+				class Item3
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={23880.5,9.0214176,10.175};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+						isPlayable=1;
+					};
+					id=10896;
+					type="B_Survivor_F";
+					atlOffset=0.012999535;
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male02ENG";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=0.99000001;
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
+			};
+			class Attributes
+			{
+			};
+			id=1843;
+		};
+		class Item13
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=4;
+				class Item0
 				{
 					dataType="Object";
 					class PositionInfo
@@ -2816,23 +2754,21 @@ class Mission
 						nAttributes=2;
 					};
 				};
-				class Item2
+				class Item1
 				{
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23878.375,9.2359962,8.1750002};
+						position[]={23875.498,8.9890566,8.618};
 					};
 					side="West";
 					flags=5;
 					class Attributes
 					{
-						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""WhiteHead_15"", true];};";
 						isPlayable=1;
 					};
-					id=10219;
-					type="CUP_B_TDF_Soldier_ATSpecialist";
-					atlOffset=0.0015649796;
+					id=10856;
+					type="CUP_B_USMC_Officer_des";
 					class CustomAttributes
 					{
 						class Attribute0
@@ -2844,7 +2780,7 @@ class Mission
 								class data
 								{
 									singleType="STRING";
-									value="Male06GRE";
+									value="Male06ENG";
 								};
 							};
 						};
@@ -2857,7 +2793,53 @@ class Mission
 								class data
 								{
 									singleType="SCALAR";
-									value=0.99000001;
+									value=0.97000003;
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
+				class Item2
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={23878.482,9.2412605,8.1719999};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+						isPlayable=1;
+					};
+					id=10861;
+					type="B_G_engineer_F";
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male05GRE";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=0.95999998;
 								};
 							};
 						};
@@ -2869,17 +2851,16 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23875.355,8.8887262,9.1440001};
+						position[]={23880,9.3716211,7.9250002};
 					};
 					side="West";
 					flags=5;
 					class Attributes
 					{
-						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""WhiteHead_21"", true];};";
 						isPlayable=1;
 					};
-					id=10223;
-					type="CUP_B_AFU_Soldier_Autorifleman";
+					id=10889;
+					type="CUP_B_HIL_MMG_Recon";
 					class CustomAttributes
 					{
 						class Attribute0
@@ -2891,7 +2872,7 @@ class Mission
 								class data
 								{
 									singleType="STRING";
-									value="Male06GRE";
+									value="Male03FRE";
 								};
 							};
 						};
@@ -2904,11 +2885,24 @@ class Mission
 								class data
 								{
 									singleType="SCALAR";
-									value=1.01;
+									value=1.04;
 								};
 							};
 						};
-						nAttributes=2;
+						class Attribute2
+						{
+							property="face";
+							expression="_this setface _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="";
+								};
+							};
+						};
+						nAttributes=3;
 					};
 				};
 			};
@@ -3036,7 +3030,7 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23878.021,9.560379,5.9309998};
+						position[]={23878.021,9.560379,5.9310002};
 					};
 					side="West";
 					flags=5;
@@ -3493,7 +3487,7 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23886.322,8.9792242,13.006};
+						position[]={23886.322,8.9795208,13.006001};
 					};
 					side="East";
 					flags=5;
@@ -3504,7 +3498,7 @@ class Mission
 					};
 					id=10237;
 					type="CUP_O_INS_Soldier_AR";
-					atlOffset=0.017703056;
+					atlOffset=0.017999649;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -11981,7 +11975,7 @@ class Mission
 			name="jetSpawn_3";
 			type="Empty";
 			colorName="ColorGreen";
-			angle=214.2809;
+			angle=214.28088;
 			id=8285;
 			atlOffset=0.094270706;
 		};
