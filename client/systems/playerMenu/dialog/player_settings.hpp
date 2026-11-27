@@ -75,9 +75,8 @@ class playerSettings {
 		};
 		
 		// Left Menu
-		class DiscordButton : w_RscButton2 {
-			idc = discordButton;
-			text = "DISCORD";
+		class UrlButton : w_RscButton2 {
+			idc = urlButton;
 			colorBackground[] = {0,0,0,0.7};
 			colorBackgroundActive[] = {0, 0.729, 1, 1};
 			onLoad = "(_this select 0) ctrlShow false";

@@ -10,14 +10,15 @@ disableSerialization;
 createDialog "playerSettings";
 
 private _Dialog = (findDisplay playersys_DIALOG);
-private _discordButton = _Dialog displayCtrl discordButton;
-private _discordURL = ["A3W_discordURL", ""] call getPublicVar;
-if (["A3W_discordButtonEnabled"] call isConfigOn && {_discordURL != ""}) then
+private _url = ["A3W_urlButtonURL", ""] call getPublicVar;
+if (["A3W_urlButtonEnabled"] call isConfigOn && {_url != ""}) then
 {
-	_discordButton ctrlSetURL _discordURL;
-	_discordButton ctrlSetURLOverlayMode 0; // Steam overlay, or the default browser if unavailable
-	_discordButton ctrlSetTooltip _discordURL;
-	_discordButton ctrlShow true;
+	private _urlButton = _Dialog displayCtrl urlButton;
+	_urlButton ctrlSetText (["A3W_urlButtonText", "DISCORD"] call getPublicVar);
+	_urlButton ctrlSetURL _url;
+	_urlButton ctrlSetURLOverlayMode 0; // Steam overlay, or the default browser if unavailable
+	_urlButton ctrlSetTooltip _url;
+	_urlButton ctrlShow true;
 };
 
 private _moneytext = _Dialog displayCtrl money_text;
