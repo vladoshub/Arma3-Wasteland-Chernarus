@@ -31,10 +31,11 @@ briefing = 0; // if 0, skip Continue button
 
 #include "debugFlag.hpp"
 
-class CfgCommands
-{
-	allowedHTMLLoadURIs[] += {"https://discord.gg/*", "https://discord.com/invite/*"};
-};
+//ALLOWED WEBSITE
+//class CfgCommands
+//{
+//	allowedHTMLLoadURIs[] += {""};
+//};
 
 // A3W UI color (default = sky blue)
 

@@ -14,7 +14,7 @@ private _url = ["A3W_urlButtonURL", ""] call getPublicVar;
 if (["A3W_urlButtonEnabled"] call isConfigOn && {_url != ""}) then
 {
 	private _urlButton = _Dialog displayCtrl urlButton;
-	_urlButton ctrlSetText (["A3W_urlButtonText", "DISCORD"] call getPublicVar);
+	_urlButton ctrlSetText (["A3W_urlButtonText", "Website"] call getPublicVar);
 	_urlButton ctrlSetURL _url;
 	_urlButton ctrlSetURLOverlayMode 0; // Steam overlay, or the default browser if unavailable
 	_urlButton ctrlSetTooltip _url;
