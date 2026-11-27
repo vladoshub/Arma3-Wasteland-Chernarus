@@ -8,7 +8,7 @@ class EditorData
 	toggles=77;
 	class ItemIDProvider
 	{
-		nextID=10897;
+		nextID=10902;
 	};
 	class MarkerIDProvider
 	{
@@ -16,14 +16,14 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=2338;
+		nextID=2349;
 	};
 	class Camera
 	{
-		pos[]={23878.926,14.768518,23.567516};
-		dir[]={-0.45252237,-0.46229616,-0.76271659};
-		up[]={-0.23598853,0.88642508,-0.39773563};
-		aside[]={-0.86017889,-5.3512231e-06,0.51037568};
+		pos[]={23871.748,15.457903,16.166975};
+		dir[]={0.37422091,-0.5405494,-0.75366026};
+		up[]={0.24046592,0.84093624,-0.48428714};
+		aside[]={-0.89585906,-1.1399679e-06,-0.44480753};
 	};
 };
 binarizationWanted=0;
@@ -539,7 +539,7 @@ class Mission
 			name="VehStore1_landSpawn";
 			type="Empty";
 			colorName="ColorBlack";
-			angle=228.85602;
+			angle=228.856;
 			id=1107;
 		};
 		class Item3
@@ -1911,53 +1911,6 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23881.5,8.0878315,15.675};
-					};
-					side="West";
-					flags=5;
-					class Attributes
-					{
-						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""WhiteHead_15"", true];};";
-						isPlayable=1;
-					};
-					id=10204;
-					type="CUP_B_US_Soldier_Engineer_OEFCP";
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="speaker";
-							expression="_this setspeaker _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="Male01ENG";
-								};
-							};
-						};
-						class Attribute1
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=0.97000003;
-								};
-							};
-						};
-						nAttributes=2;
-					};
-				};
-				class Item1
-				{
-					dataType="Object";
-					class PositionInfo
-					{
 						position[]={23879.875,7.8601103,16.174999};
 					};
 					side="West";
@@ -2000,7 +1953,7 @@ class Mission
 						nAttributes=2;
 					};
 				};
-				class Item2
+				class Item1
 				{
 					dataType="Object";
 					class PositionInfo
@@ -2047,7 +2000,7 @@ class Mission
 						nAttributes=2;
 					};
 				};
-				class Item3
+				class Item2
 				{
 					dataType="Object";
 					class PositionInfo
@@ -2087,6 +2040,52 @@ class Mission
 								{
 									singleType="SCALAR";
 									value=0.95999998;
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
+				class Item3
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={23882.125,8.1372423,15.675};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+						isPlayable=1;
+					};
+					id=10897;
+					type="CUP_B_TDF_Soldier_Engineer";
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male04GRE";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=1;
 								};
 							};
 						};
@@ -2169,6 +2168,7 @@ class Mission
 					};
 					id=10220;
 					type="CUP_B_BAF_Soldier_GunnerArty_MTP";
+					atlOffset=9.5367432e-07;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -2606,52 +2606,6 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23877.529,8.8115902,10.304};
-					};
-					side="West";
-					flags=5;
-					class Attributes
-					{
-						isPlayable=1;
-					};
-					id=10895;
-					type="CUP_B_US_Sniper_OCP";
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="speaker";
-							expression="_this setspeaker _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="Male11ENG";
-								};
-							};
-						};
-						class Attribute1
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=1;
-								};
-							};
-						};
-						nAttributes=2;
-					};
-				};
-				class Item3
-				{
-					dataType="Object";
-					class PositionInfo
-					{
 						position[]={23880.5,9.0214176,10.175};
 					};
 					side="West";
@@ -2688,6 +2642,52 @@ class Mission
 								{
 									singleType="SCALAR";
 									value=0.99000001;
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
+				class Item3
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={23877.627,8.8141127,10.320001};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+						isPlayable=1;
+					};
+					id=10899;
+					type="CUP_B_BAF_Soldier_Competitor_DDPM";
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male01ENGB";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=1;
 								};
 							};
 						};
@@ -2923,10 +2923,10 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23876.811,9.4466515,6.2250004};
+						position[]={23876.75,9.468771,6.0500002};
 					};
 					side="West";
-					flags=5;
+					flags=7;
 					class Attributes
 					{
 						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""Default"", true];};";
@@ -2983,54 +2983,7 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23879.625,9.7098341,5.5500002};
-					};
-					side="West";
-					flags=7;
-					class Attributes
-					{
-						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""TanoanHead_A3_04"", true];};";
-						isPlayable=1;
-					};
-					id=10209;
-					type="CUP_B_HIL_Officer";
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="speaker";
-							expression="_this setspeaker _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="Male03FRE";
-								};
-							};
-						};
-						class Attribute1
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=1.02;
-								};
-							};
-						};
-						nAttributes=2;
-					};
-				};
-				class Item2
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={23878.021,9.560379,5.9310002};
+						position[]={23878.5,9.6355314,5.6750002};
 					};
 					side="West";
 					flags=5;
@@ -3041,6 +2994,7 @@ class Mission
 					};
 					id=10214;
 					type="B_T_ghillie_tna_F";
+					atlOffset=0.0097417831;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -3072,22 +3026,22 @@ class Mission
 						nAttributes=2;
 					};
 				};
-				class Item3
+				class Item2
 				{
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={23874.92,9.2264872,6.974};
+						position[]={23875.25,9.2861233,6.8000002};
 					};
 					side="West";
 					flags=5;
 					class Attributes
 					{
-						init="; if (isServer) then {this setVariable [""A3W_edenFace"", ""WhiteHead_12"", true];};";
 						isPlayable=1;
 					};
-					id=10224;
-					type="CUP_B_ILDU_Soldier_ReconMarksman";
+					id=10900;
+					type="CUP_B_CDF_Soldier_Light_DST";
+					atlOffset=0.014792442;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -3099,7 +3053,7 @@ class Mission
 								class data
 								{
 									singleType="STRING";
-									value="Male02ENGB";
+									value="CUP_D_Male03_CZ_ACR";
 								};
 							};
 						};
@@ -3112,7 +3066,53 @@ class Mission
 								class data
 								{
 									singleType="SCALAR";
-									value=1.05;
+									value=0.99000001;
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
+				class Item3
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={23880.25,9.7513418,5.5500002};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+						isPlayable=1;
+					};
+					id=10901;
+					type="CUP_B_CZ_Soldier_Unarmed_WDL";
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="CUP_D_Male03_CZ_ACR";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=1.03;
 								};
 							};
 						};
