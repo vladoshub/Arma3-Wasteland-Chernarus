@@ -17,8 +17,6 @@
 
 disableSerialization;
 
-private _player = _this;
-
 if (!isNil "spawnActionHandle" && {typeName spawnActionHandle == "SCRIPT"} && {!scriptDone spawnActionHandle}) exitWith {};
 
 spawnActionHandle = (_this select 1) spawn
@@ -33,7 +31,8 @@ spawnActionHandle = (_this select 1) spawn
 	player setVariable ["killOnBaseFlag", nil, true];
 	R3F_LOG_mutex_local_verrou = false;
 
-	if (isNil "playerData_resetPos") then
+	// Saved gear can go through the spawn dialog when only the saved position was reset.
+	if (isNil "playerData_alive" && {isNil "playerData_resetPos"}) then
 	{
 
 
@@ -133,14 +132,18 @@ if(missionNamespace getVariable [_playerGlobalNotFirstInit, true]) then {
 	_baseMoney = ["A3W_startingMoney", 100] call getPublicVar;
 	[player, _baseMoney, true] call A3W_fnc_setCMoney;
 
-    if (hmd _player != "") then {
-        player unlinkItem (hmd player);
-    };
+	private _nvg = hmd player;
+	if (_nvg != "") then {
+		player unlinkItem _nvg;
+	};
 
-    private _binoc = binocular _player;
-        if (_binoc != "") then {
-        player removeWeapon _binoc;
-    };
+	private _weaponConfig = configFile >> "CfgWeapons";
+	{
+		// NVGoggles item type, including vanilla variants and CUP goggles.
+		if (getNumber (_weaponConfig >> _x >> "ItemInfo" >> "type") == 616) then {
+			player removeItem _x;
+		};
+	} forEach items player;
 
 	 /*
 	if(["A3W_use_CUP", false] call getPublicVar) then {
